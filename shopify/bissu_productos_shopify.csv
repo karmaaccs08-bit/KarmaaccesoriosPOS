@@ -1,23 +1,23 @@
 Handle,Title,Body (HTML),Vendor,Product Category,Type,Tags,Published,Option1 Name,Option1 Value,Variant SKU,Variant Grams,Variant Inventory Tracker,Variant Inventory Policy,Variant Fulfillment Service,Variant Price,Variant Compare At Price,Variant Requires Shipping,Variant Taxable,Variant Barcode,Image Src,Image Position,Image Alt Text,Gift Card,SEO Title,SEO Description,Variant Image,Variant Weight Unit,Status
-bissu-serum-con-color-piel-desnuda-30-ml,BISSÚ Sérum con Color Piel Desnuda 30 ml,<p>Sérum con color con 1% de ácido hialurónico puro. 30 ml.</p>,BISSÚ,,Sérum con color,"BISSÚ, maquillaje, sérum con color",TRUE,Tono,Brisa,BIS-SER-01,,,deny,manual,131.00,,TRUE,TRUE,,,,,FALSE,,,,g,active
+bissu-serum-con-color-piel-desnuda-30-ml,BISSÚ Sérum con Color Piel Desnuda 30 ml,<p>Sérum con color con 1% de ácido hialurónico puro. 30 ml.</p>,BISSÚ,,Sérum con color,"BISSÚ, maquillaje, mayoreo-12, sérum con color",TRUE,Tono,Brisa,BIS-SER-01,,,deny,manual,131.00,,TRUE,TRUE,,,,,FALSE,,,,g,active
 bissu-serum-con-color-piel-desnuda-30-ml,,,,,,,,,Espuma,BIS-SER-02,,,deny,manual,131.00,,TRUE,TRUE,,,,,,,,,g,
 bissu-serum-con-color-piel-desnuda-30-ml,,,,,,,,,Sirena,BIS-SER-03,,,deny,manual,131.00,,TRUE,TRUE,,,,,,,,,g,
 bissu-serum-con-color-piel-desnuda-30-ml,,,,,,,,,Encanto,BIS-SER-04,,,deny,manual,131.00,,TRUE,TRUE,,,,,,,,,g,
 bissu-serum-con-color-piel-desnuda-30-ml,,,,,,,,,Místico,BIS-SER-05,,,deny,manual,131.00,,TRUE,TRUE,,,,,,,,,g,
-bissu-broncedor,BISSÚ Broncedor,<p>Broncedor en polvo compacto.</p>,BISSÚ,,Broncedor,"BISSÚ, maquillaje, broncedor",TRUE,Tono,01 Libra,BIS-BRO-01,,,deny,manual,59.00,,TRUE,TRUE,,,,,FALSE,,,,g,active
+bissu-broncedor,BISSÚ Broncedor,<p>Broncedor en polvo compacto.</p>,BISSÚ,,Broncedor,"BISSÚ, maquillaje, mayoreo-12, broncedor",TRUE,Tono,01 Libra,BIS-BRO-01,,,deny,manual,59.00,,TRUE,TRUE,,,,,FALSE,,,,g,active
 bissu-broncedor,,,,,,,,,02 Escorpión,BIS-BRO-02,,,deny,manual,59.00,,TRUE,TRUE,,,,,,,,,g,
 bissu-broncedor,,,,,,,,,03 Hercules,BIS-BRO-03,,,deny,manual,59.00,,TRUE,TRUE,,,,,,,,,g,
 bissu-broncedor,,,,,,,,,04 Perseo,BIS-BRO-04,,,deny,manual,59.00,,TRUE,TRUE,,,,,,,,,g,
 bissu-broncedor,,,,,,,,,05 Cisne,BIS-BRO-05,,,deny,manual,59.00,,TRUE,TRUE,,,,,,,,,g,
 bissu-broncedor,,,,,,,,,06 Pegaso,BIS-BRO-06,,,deny,manual,59.00,,TRUE,TRUE,,,,,,,,,g,
-bissu-contorneador,BISSÚ Contorneador,<p>Contorneador en polvo.</p>,BISSÚ,,Contorneador,"BISSÚ, maquillaje, contorneador",TRUE,Tono,01 Claro medio,BIS-CON-01,,,deny,manual,138.00,,TRUE,TRUE,,,,,FALSE,,,,g,active
+bissu-contorneador,BISSÚ Contorneador,<p>Contorneador en polvo.</p>,BISSÚ,,Contorneador,"BISSÚ, maquillaje, mayoreo-12, contorneador",TRUE,Tono,01 Claro medio,BIS-CON-01,,,deny,manual,138.00,,TRUE,TRUE,,,,,FALSE,,,,g,active
 bissu-contorneador,,,,,,,,,02 Medio bronceado,BIS-CON-02,,,deny,manual,138.00,,TRUE,TRUE,,,,,,,,,g,
 bissu-contorneador,,,,,,,,,03 Bronceado Oscuro,BIS-CON-03,,,deny,manual,138.00,,TRUE,TRUE,,,,,,,,,g,
-bissu-paleta-de-rostro,BISSÚ Paleta de Rostro,<p>Paleta de rostro de 6 tonos.</p>,BISSÚ,,Paletas,"BISSÚ, maquillaje, paletas",TRUE,Tono,01 La mera mera,BIS-PAL-01,,,deny,manual,0.00,,TRUE,TRUE,,,,,FALSE,,,,g,draft
+bissu-paleta-de-rostro,BISSÚ Paleta de Rostro,<p>Paleta de rostro de 6 tonos.</p>,BISSÚ,,Paletas,"BISSÚ, maquillaje, mayoreo-12, paletas",TRUE,Tono,01 La mera mera,BIS-PAL-01,,,deny,manual,0.00,,TRUE,TRUE,,,,,FALSE,,,,g,draft
 bissu-paleta-de-rostro,,,,,,,,,02 La de cajón,BIS-PAL-02,,,deny,manual,0.00,,TRUE,TRUE,,,,,,,,,g,
 bissu-paleta-de-rostro,,,,,,,,,03 La Buenaza,BIS-PAL-03,,,deny,manual,0.00,,TRUE,TRUE,,,,,,,,,g,
 bissu-paleta-de-rostro,,,,,,,,,04 La Chida,BIS-PAL-04,,,deny,manual,0.00,,TRUE,TRUE,,,,,,,,,g,
-bissu-corrector-en-barra,BISSÚ Corrector en Barra,<p>Corrector en barra.</p>,BISSÚ,,Correctores,"BISSÚ, maquillaje, correctores",TRUE,Tono,01 Neutralizer,BIS-COB-01,,,deny,manual,28.00,,TRUE,TRUE,,,,,FALSE,,,,g,active
+bissu-corrector-en-barra,BISSÚ Corrector en Barra,<p>Corrector en barra.</p>,BISSÚ,,Correctores,"BISSÚ, maquillaje, mayoreo-12, correctores",TRUE,Tono,01 Neutralizer,BIS-COB-01,,,deny,manual,28.00,,TRUE,TRUE,,,,,FALSE,,,,g,active
 bissu-corrector-en-barra,,,,,,,,,02 Light Beige,BIS-COB-02,,,deny,manual,28.00,,TRUE,TRUE,,,,,,,,,g,
 bissu-corrector-en-barra,,,,,,,,,03 Beige,BIS-COB-03,,,deny,manual,28.00,,TRUE,TRUE,,,,,,,,,g,
 bissu-corrector-en-barra,,,,,,,,,04 Medium Beige,BIS-COB-04,,,deny,manual,28.00,,TRUE,TRUE,,,,,,,,,g,
@@ -32,7 +32,7 @@ bissu-corrector-en-barra,,,,,,,,,12 Brick,BIS-COB-12,,,deny,manual,28.00,,TRUE,T
 bissu-corrector-en-barra,,,,,,,,,13 Salmon,BIS-COB-13,,,deny,manual,28.00,,TRUE,TRUE,,,,,,,,,g,
 bissu-corrector-en-barra,,,,,,,,,14 Almond,BIS-COB-14,,,deny,manual,28.00,,TRUE,TRUE,,,,,,,,,g,
 bissu-corrector-en-barra,,,,,,,,,15 Chocolate,BIS-COB-15,,,deny,manual,28.00,,TRUE,TRUE,,,,,,,,,g,
-bissu-corrector-liquido,BISSÚ Corrector Líquido,<p>Corrector líquido.</p>,BISSÚ,,Correctores,"BISSÚ, maquillaje, correctores",TRUE,Tono,01 Soleta,BIS-COL-01,,,deny,manual,71.00,,TRUE,TRUE,,,,,FALSE,,,,g,active
+bissu-corrector-liquido,BISSÚ Corrector Líquido,<p>Corrector líquido.</p>,BISSÚ,,Correctores,"BISSÚ, maquillaje, mayoreo-12, correctores",TRUE,Tono,01 Soleta,BIS-COL-01,,,deny,manual,71.00,,TRUE,TRUE,,,,,FALSE,,,,g,active
 bissu-corrector-liquido,,,,,,,,,02 Alfajor,BIS-COL-02,,,deny,manual,71.00,,TRUE,TRUE,,,,,,,,,g,
 bissu-corrector-liquido,,,,,,,,,03 Oblea,BIS-COL-03,,,deny,manual,71.00,,TRUE,TRUE,,,,,,,,,g,
 bissu-corrector-liquido,,,,,,,,,04 Polvoron,BIS-COL-04,,,deny,manual,71.00,,TRUE,TRUE,,,,,,,,,g,
@@ -42,7 +42,7 @@ bissu-corrector-liquido,,,,,,,,,07 Coyota,BIS-COL-07,,,deny,manual,71.00,,TRUE,T
 bissu-corrector-liquido,,,,,,,,,08 Pretzel,BIS-COL-08,,,deny,manual,71.00,,TRUE,TRUE,,,,,,,,,g,
 bissu-corrector-liquido,,,,,,,,,09 Macarron,BIS-COL-09,,,deny,manual,71.00,,TRUE,TRUE,,,,,,,,,g,
 bissu-corrector-liquido,,,,,,,,,10 Brownie,BIS-COL-10,,,deny,manual,71.00,,TRUE,TRUE,,,,,,,,,g,
-bissu-iluminador-en-polvo,BISSÚ Iluminador en Polvo,<p>Iluminador en polvo.</p>,BISSÚ,,Iluminadores,"BISSÚ, maquillaje, iluminadores",TRUE,Tono,01 Aries,BIS-ILU-01,,,deny,manual,61.00,,TRUE,TRUE,,,,,FALSE,,,,g,active
+bissu-iluminador-en-polvo,BISSÚ Iluminador en Polvo,<p>Iluminador en polvo.</p>,BISSÚ,,Iluminadores,"BISSÚ, maquillaje, mayoreo-12, iluminadores",TRUE,Tono,01 Aries,BIS-ILU-01,,,deny,manual,61.00,,TRUE,TRUE,,,,,FALSE,,,,g,active
 bissu-iluminador-en-polvo,,,,,,,,,02 Tauro,BIS-ILU-02,,,deny,manual,61.00,,TRUE,TRUE,,,,,,,,,g,
 bissu-iluminador-en-polvo,,,,,,,,,03 Geminis,BIS-ILU-03,,,deny,manual,61.00,,TRUE,TRUE,,,,,,,,,g,
 bissu-iluminador-en-polvo,,,,,,,,,04 Cancer,BIS-ILU-04,,,deny,manual,61.00,,TRUE,TRUE,,,,,,,,,g,
@@ -52,7 +52,7 @@ bissu-iluminador-en-polvo,,,,,,,,,07 Sagitario,BIS-ILU-07,,,deny,manual,61.00,,T
 bissu-iluminador-en-polvo,,,,,,,,,08 Capricornio,BIS-ILU-08,,,deny,manual,61.00,,TRUE,TRUE,,,,,,,,,g,
 bissu-iluminador-en-polvo,,,,,,,,,09 Acuario,BIS-ILU-09,,,deny,manual,61.00,,TRUE,TRUE,,,,,,,,,g,
 bissu-iluminador-en-polvo,,,,,,,,,10 Piscis,BIS-ILU-10,,,deny,manual,61.00,,TRUE,TRUE,,,,,,,,,g,
-bissu-maquillaje-compacto,BISSÚ Maquillaje Compacto,<p>Maquillaje compacto.</p>,BISSÚ,,Base de maquillaje,"BISSÚ, maquillaje, base de maquillaje",TRUE,Tono,01 Traslucid,BIS-MAC-01,,,deny,manual,117.00,,TRUE,TRUE,,,,,FALSE,,,,g,active
+bissu-maquillaje-compacto,BISSÚ Maquillaje Compacto,<p>Maquillaje compacto.</p>,BISSÚ,,Base de maquillaje,"BISSÚ, maquillaje, mayoreo-12, base de maquillaje",TRUE,Tono,01 Traslucid,BIS-MAC-01,,,deny,manual,117.00,,TRUE,TRUE,,,,,FALSE,,,,g,active
 bissu-maquillaje-compacto,,,,,,,,,02 Fresco,BIS-MAC-02,,,deny,manual,117.00,,TRUE,TRUE,,,,,,,,,g,
 bissu-maquillaje-compacto,,,,,,,,,03 Nude,BIS-MAC-03,,,deny,manual,117.00,,TRUE,TRUE,,,,,,,,,g,
 bissu-maquillaje-compacto,,,,,,,,,04 Sand,BIS-MAC-04,,,deny,manual,117.00,,TRUE,TRUE,,,,,,,,,g,
@@ -67,7 +67,7 @@ bissu-maquillaje-compacto,,,,,,,,,12 Softan,BIS-MAC-12,,,deny,manual,117.00,,TRU
 bissu-maquillaje-compacto,,,,,,,,,13 Bronze,BIS-MAC-13,,,deny,manual,117.00,,TRUE,TRUE,,,,,,,,,g,
 bissu-maquillaje-compacto,,,,,,,,,14 Capuccino,BIS-MAC-14,,,deny,manual,117.00,,TRUE,TRUE,,,,,,,,,g,
 bissu-maquillaje-compacto,,,,,,,,,15 Cocoa,BIS-MAC-15,,,deny,manual,117.00,,TRUE,TRUE,,,,,,,,,g,
-bissu-maquillaje-liquido,BISSÚ Maquillaje Líquido,<p>Maquillaje líquido.</p>,BISSÚ,,Base de maquillaje,"BISSÚ, maquillaje, base de maquillaje",TRUE,Tono,01 Vainilla,BIS-MAL-01,,,deny,manual,163.00,,TRUE,TRUE,,,,,FALSE,,,,g,active
+bissu-maquillaje-liquido,BISSÚ Maquillaje Líquido,<p>Maquillaje líquido.</p>,BISSÚ,,Base de maquillaje,"BISSÚ, maquillaje, mayoreo-12, base de maquillaje",TRUE,Tono,01 Vainilla,BIS-MAL-01,,,deny,manual,163.00,,TRUE,TRUE,,,,,FALSE,,,,g,active
 bissu-maquillaje-liquido,,,,,,,,,02 Piñon,BIS-MAL-02,,,deny,manual,163.00,,TRUE,TRUE,,,,,,,,,g,
 bissu-maquillaje-liquido,,,,,,,,,03 Macadamia,BIS-MAL-03,,,deny,manual,163.00,,TRUE,TRUE,,,,,,,,,g,
 bissu-maquillaje-liquido,,,,,,,,,04 Latte,BIS-MAL-04,,,deny,manual,163.00,,TRUE,TRUE,,,,,,,,,g,
@@ -79,9 +79,9 @@ bissu-maquillaje-liquido,,,,,,,,,09 Amaretto,BIS-MAL-09,,,deny,manual,163.00,,TR
 bissu-maquillaje-liquido,,,,,,,,,10 Rompope,BIS-MAL-10,,,deny,manual,163.00,,TRUE,TRUE,,,,,,,,,g,
 bissu-maquillaje-liquido,,,,,,,,,11 macchiato,BIS-MAL-11,,,deny,manual,163.00,,TRUE,TRUE,,,,,,,,,g,
 bissu-maquillaje-liquido,,,,,,,,,12 Cajeta,BIS-MAL-12,,,deny,manual,163.00,,TRUE,TRUE,,,,,,,,,g,
-bissu-primer-para-rostro,BISSÚ Primer para Rostro,<p>Primer para rostro.</p>,BISSÚ,,Primer,"BISSÚ, maquillaje, primer",TRUE,Title,Default Title,BIS-PRI-01,,,deny,manual,195.00,,TRUE,TRUE,,,,,FALSE,,,,g,active
-bissu-polvo-fijador,BISSÚ Polvo Fijador,<p>Polvo fijador.</p>,BISSÚ,,Polvos,"BISSÚ, maquillaje, polvos",TRUE,Title,Default Title,BIS-POF-01,,,deny,manual,107.00,,TRUE,TRUE,,,,,FALSE,,,,g,active
-bissu-rubor-en-polvo,BISSÚ Rubor en Polvo,<p>Rubor en polvo.</p>,BISSÚ,,Rubor,"BISSÚ, maquillaje, rubor",TRUE,Tono,01 Salmon,BIS-RUB-01,,,deny,manual,68.00,,TRUE,TRUE,,,,,FALSE,,,,g,active
+bissu-primer-para-rostro,BISSÚ Primer para Rostro,<p>Primer para rostro.</p>,BISSÚ,,Primer,"BISSÚ, maquillaje, mayoreo-12, primer",TRUE,Title,Default Title,BIS-PRI-01,,,deny,manual,195.00,,TRUE,TRUE,,,,,FALSE,,,,g,active
+bissu-polvo-fijador,BISSÚ Polvo Fijador,<p>Polvo fijador.</p>,BISSÚ,,Polvos,"BISSÚ, maquillaje, mayoreo-12, polvos",TRUE,Title,Default Title,BIS-POF-01,,,deny,manual,107.00,,TRUE,TRUE,,,,,FALSE,,,,g,active
+bissu-rubor-en-polvo,BISSÚ Rubor en Polvo,<p>Rubor en polvo.</p>,BISSÚ,,Rubor,"BISSÚ, maquillaje, mayoreo-12, rubor",TRUE,Tono,01 Salmon,BIS-RUB-01,,,deny,manual,68.00,,TRUE,TRUE,,,,,FALSE,,,,g,active
 bissu-rubor-en-polvo,,,,,,,,,02 Arena,BIS-RUB-02,,,deny,manual,68.00,,TRUE,TRUE,,,,,,,,,g,
 bissu-rubor-en-polvo,,,,,,,,,03 Sienna,BIS-RUB-03,,,deny,manual,68.00,,TRUE,TRUE,,,,,,,,,g,
 bissu-rubor-en-polvo,,,,,,,,,04 Natural,BIS-RUB-04,,,deny,manual,68.00,,TRUE,TRUE,,,,,,,,,g,
@@ -112,16 +112,16 @@ bissu-rubor-en-polvo,,,,,,,,,28 Toronja,BIS-RUB-28,,,deny,manual,68.00,,TRUE,TRU
 bissu-rubor-en-polvo,,,,,,,,,29 Rosa Mexicano,BIS-RUB-29,,,deny,manual,68.00,,TRUE,TRUE,,,,,,,,,g,
 bissu-rubor-en-polvo,,,,,,,,,30 Sandia Picante,BIS-RUB-30,,,deny,manual,68.00,,TRUE,TRUE,,,,,,,,,g,
 bissu-rubor-en-polvo,,,,,,,,,31 Jacaranda,BIS-RUB-31,,,deny,manual,68.00,,TRUE,TRUE,,,,,,,,,g,
-bissu-delineador-tintaline,BISSÚ Delineador Tintaline,<p>Delineador Tintaline.</p>,BISSÚ,,Delineadores,"BISSÚ, maquillaje, delineadores",TRUE,Tono,01 Negro,BIS-TIN-01,,,deny,manual,75.00,,TRUE,TRUE,,,,,FALSE,,,,g,active
+bissu-delineador-tintaline,BISSÚ Delineador Tintaline,<p>Delineador Tintaline.</p>,BISSÚ,,Delineadores,"BISSÚ, maquillaje, mayoreo-12, delineadores",TRUE,Tono,01 Negro,BIS-TIN-01,,,deny,manual,75.00,,TRUE,TRUE,,,,,FALSE,,,,g,active
 bissu-delineador-tintaline,,,,,,,,,10 Plata,BIS-TIN-02,,,deny,manual,75.00,,TRUE,TRUE,,,,,,,,,g,
 bissu-delineador-tintaline,,,,,,,,,09 Dorado,BIS-TIN-03,,,deny,manual,75.00,,TRUE,TRUE,,,,,,,,,g,
 bissu-delineador-tintaline,,,,,,,,,17 Champagne,BIS-TIN-04,,,deny,manual,75.00,,TRUE,TRUE,,,,,,,,,g,
-bissu-delineador-retractil,BISSÚ Delineador Retráctil,<p>Delineador retráctil.</p>,BISSÚ,,Delineadores,"BISSÚ, maquillaje, delineadores",TRUE,Tono,01 Negro,BIS-DER-01,,,deny,manual,63.00,,TRUE,TRUE,,,,,FALSE,,,,g,active
+bissu-delineador-retractil,BISSÚ Delineador Retráctil,<p>Delineador retráctil.</p>,BISSÚ,,Delineadores,"BISSÚ, maquillaje, mayoreo-12, delineadores",TRUE,Tono,01 Negro,BIS-DER-01,,,deny,manual,63.00,,TRUE,TRUE,,,,,FALSE,,,,g,active
 bissu-delineador-retractil,,,,,,,,,02 Café,BIS-DER-02,,,deny,manual,63.00,,TRUE,TRUE,,,,,,,,,g,
-bissu-plumin-delineador,BISSÚ Plumín Delineador,<p>Plumín delineador.</p>,BISSÚ,,Delineadores,"BISSÚ, maquillaje, delineadores",TRUE,Tono,01 Negro,BIS-PLU-01,,,deny,manual,100.00,,TRUE,TRUE,,,,,FALSE,,,,g,active
+bissu-plumin-delineador,BISSÚ Plumín Delineador,<p>Plumín delineador.</p>,BISSÚ,,Delineadores,"BISSÚ, maquillaje, mayoreo-12, delineadores",TRUE,Tono,01 Negro,BIS-PLU-01,,,deny,manual,100.00,,TRUE,TRUE,,,,,FALSE,,,,g,active
 bissu-plumin-delineador,,,,,,,,,02 Café,BIS-PLU-02,,,deny,manual,100.00,,TRUE,TRUE,,,,,,,,,g,
 bissu-plumin-delineador,,,,,,,,,10 Plata,BIS-PLU-03,,,deny,manual,100.00,,TRUE,TRUE,,,,,,,,,g,
-bissu-sombra-para-cejas,BISSÚ Sombra para Cejas,<p>Sombra para cejas.</p>,BISSÚ,,Cejas,"BISSÚ, maquillaje, cejas",TRUE,Tono,01 Lenteja,BIS-SOC-01,,,deny,manual,53.00,,TRUE,TRUE,,,,,FALSE,,,,g,active
+bissu-sombra-para-cejas,BISSÚ Sombra para Cejas,<p>Sombra para cejas.</p>,BISSÚ,,Cejas,"BISSÚ, maquillaje, mayoreo-12, cejas",TRUE,Tono,01 Lenteja,BIS-SOC-01,,,deny,manual,53.00,,TRUE,TRUE,,,,,FALSE,,,,g,active
 bissu-sombra-para-cejas,,,,,,,,,02 Anis,BIS-SOC-02,,,deny,manual,53.00,,TRUE,TRUE,,,,,,,,,g,
 bissu-sombra-para-cejas,,,,,,,,,03 Azafran,BIS-SOC-03,,,deny,manual,53.00,,TRUE,TRUE,,,,,,,,,g,
 bissu-sombra-para-cejas,,,,,,,,,04 Jengibre,BIS-SOC-04,,,deny,manual,53.00,,TRUE,TRUE,,,,,,,,,g,
